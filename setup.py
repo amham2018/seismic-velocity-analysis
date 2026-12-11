@@ -7,5 +7,6 @@ setup(
     python_requires=">=3.8",
     author="Senior Geophysicist",
     description="seismic-velocity-analysis — seismic data processing & imaging toolkit",
-    license="MIT",
+    license="Proprietary",
+    license_files=["LICENSE"],
 )
